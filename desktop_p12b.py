@@ -1,0 +1,16 @@
+"""Independent P1-2B launcher. Frozen launchers remain unchanged."""
+from pathlib import Path
+import sys
+def main()->int:
+    sys.path.insert(0,str(Path(__file__).resolve().parent/'src'))
+    import argparse
+    parser=argparse.ArgumentParser(description='P1-2B controlled transient plume')
+    parser.add_argument('--workspace',type=Path);parser.add_argument('--readonly',action='store_true')
+    args=parser.parse_args()
+    from PySide6.QtWidgets import QApplication
+    from PySide6.QtGui import QFont
+    from leak_risk_desktop.transient_window import P12BMainWindow
+    app=QApplication(sys.argv[:1]);app.setFont(QFont('Microsoft YaHei UI',10));window=P12BMainWindow()
+    if args.workspace:window.open_project(args.workspace,readonly=args.readonly)
+    window.show();return app.exec()
+if __name__=='__main__':sys.exit(main())

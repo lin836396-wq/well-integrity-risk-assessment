@@ -1,0 +1,35 @@
+{
+  "schema_version": "m5_criteria_v1.3",
+  "criteria_config_id": "owner_gb36894_2018_v13",
+  "config_version": "owner_confirmed_20260926_v1",
+  "standard_name": "危险化学品生产装置和储存设施风险基准",
+  "standard_version": "GB 36894—2018",
+  "applicability": "本次负责人明确指定的数值与边界；项目目标类别及设施状态须另行提供。本配置不授予场景/工程适用性批准，社会风险只作筛查对照。",
+  "source_record_id": "owner_criteria_20260926",
+  "approval_status": "approved",
+  "approval_record_id": "user_phase2_instructions_20260926_section_D07",
+  "ir_thresholds": [
+    {"target_category": "高度敏感防护目标", "facility_status": "new", "value_a_inv": 3e-7},
+    {"target_category": "高度敏感防护目标", "facility_status": "existing", "value_a_inv": 3e-6},
+    {"target_category": "重要防护目标", "facility_status": "new", "value_a_inv": 3e-7},
+    {"target_category": "重要防护目标", "facility_status": "existing", "value_a_inv": 3e-6},
+    {"target_category": "一般防护目标一类", "facility_status": "new", "value_a_inv": 3e-7},
+    {"target_category": "一般防护目标一类", "facility_status": "existing", "value_a_inv": 3e-6},
+    {"target_category": "一般防护目标二类", "facility_status": "new", "value_a_inv": 3e-6},
+    {"target_category": "一般防护目标二类", "facility_status": "existing", "value_a_inv": 1e-5},
+    {"target_category": "一般防护目标三类", "facility_status": "new", "value_a_inv": 1e-5},
+    {"target_category": "一般防护目标三类", "facility_status": "existing", "value_a_inv": 3e-5}
+  ],
+  "fn_control_points": [
+    {"n": 1, "lower_a_inv": 1e-5, "upper_a_inv": 1e-3},
+    {"n": 10, "lower_a_inv": 1e-6, "upper_a_inv": 1e-4},
+    {"n": 100, "lower_a_inv": 1e-7, "upper_a_inv": 1e-5},
+    {"n": 1000, "lower_a_inv": 1e-8, "upper_a_inv": 1e-6}
+  ],
+  "interpolation_method": "log_log_linear",
+  "ir_equality": "acceptable",
+  "lower_equality": "acceptable",
+  "upper_equality": "unacceptable",
+  "out_of_range_policy": "NOT_JUDGED",
+  "rounding_policy": "ceil_after_scenario_total"
+}

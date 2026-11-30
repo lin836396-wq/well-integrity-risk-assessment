@@ -1,0 +1,96 @@
+/* Dark overrides.  The light sheet remains the shared geometry/typography base. */
+* { color: @TEXT@; }
+QWidget#AppRoot, QStackedWidget, QDialog, QMessageBox { background: @WINDOW@; }
+QFrame#TitleBar { background: @TOPBAR@; border-bottom-color: @BORDER@; }
+QLabel#AppTitle, QLabel#PageTitle, QLabel#CardTitle, QLabel#PanelTitle { color: @ON_ACCENT@; }
+QLabel#Date, QLabel#Subtitle, QLabel#M6CompactStatus, QLabel#M6LoadStatus,
+QLabel#DisabledReason, QLabel#Status, QLabel[visualRole="secondary"] { color: @MUTED@; }
+QLabel#M6ContourCount { color: @ACCENT@; font-weight: 600; }
+QPushButton#M6ContourMinus, QPushButton#M6ContourPlus {
+    min-width: 24px; max-width: 24px; min-height: 24px; max-height: 24px; padding: 0;
+}
+QLabel#SaveBadge { background: @SELECTION@; color: @SELECTION_TEXT@; }
+QLabel#SaveBadge[failed="true"] { background: @ERROR_BG@; color: @INPUT_ERROR@; }
+
+QFrame#Sidebar, QScrollArea#SidebarScroll { background: @SIDEBAR@; }
+QLabel#SidebarTitle { color: @ACCENT@; }
+QLabel#SidebarFootnote { color: @MUTED@; }
+QPushButton#NavButton { color: @TEXT@; background: transparent; }
+QPushButton#NavButton:hover { background: @FLOATING@; color: @ON_ACCENT@; }
+QPushButton#NavButton:checked { background: @ACCENT_FILL@; color: @ON_ACCENT@; }
+
+QFrame#Card, QGroupBox, QTabWidget::pane { background: @PANEL@; border-color: @BORDER@; }
+QGroupBox::title { color: @TEXT@; background: @PANEL@; }
+QWidget#CompositionInputUnit { background: @SUBTLE@; border-color: @BORDER@; }
+QTabBar::tab { color: @MUTED@; background: @FLOATING@; border-color: @BORDER@; }
+QTabBar::tab:hover { color: @ACCENT@; background: @SELECTION@; }
+QTabBar::tab:selected { color: @ACCENT@; background: @PANEL@; border-top-color: @ACCENT@; }
+
+QPushButton { color: @TEXT@; background: @FLOATING@; border-color: @BORDER@; }
+QPushButton:hover { color: @ACCENT@; background: @SELECTION@; border-color: @ACCENT@; }
+QPushButton:pressed { color: @SELECTION_TEXT@; background: @SELECTION@; border-color: @ACCENT@; }
+QPushButton:disabled { color: @INPUT_DISABLED@; background: @SUBTLE@; border-color: @BORDER@; }
+QPushButton[role="primary"] { color: @ON_ACCENT@; background: @ACCENT_FILL@; border-color: @ACCENT_FILL@; }
+QPushButton[role="primary"]:hover { color: @ON_ACCENT@; background: @ACCENT_HOVER@; border-color: @ACCENT_HOVER@; }
+QPushButton[role="primary"]:pressed { color: @ON_ACCENT@; background: @ACCENT_PRESSED@; border-color: @ACCENT_PRESSED@; }
+QPushButton[role="primary"]:disabled { color: @INPUT_DISABLED@; background: @DISABLED_BG@; border-color: @DISABLED_BG@; }
+QPushButton[role="danger"] { color: @DANGER_TEXT@; background: @FLOATING@; border-color: @DANGER_BORDER@; }
+QPushButton[role="danger"]:hover { color: @DANGER_TEXT@; background: @ERROR_BG@; border-color: @ERROR@; }
+
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit, QTimeEdit, QDateTimeEdit, QPlainTextEdit, QTextEdit {
+    color: @INPUT_VALUE@; background: @FLOATING@; border-color: @BORDER@;
+    placeholder-text-color: @MUTED@;
+    selection-background-color: @ACCENT_FILL@; selection-color: @SELECTION_TEXT@;
+}
+QLineEdit:hover, QComboBox:hover, QSpinBox:hover, QDoubleSpinBox:hover, QDateEdit:hover, QTimeEdit:hover, QDateTimeEdit:hover { border-color: @ACCENT@; }
+QLineEdit:read-only, QSpinBox:read-only, QDoubleSpinBox:read-only, QDateEdit:read-only,
+QTimeEdit:read-only, QDateTimeEdit:read-only, QPlainTextEdit:read-only, QTextEdit:read-only {
+    color: @INPUT_READONLY@; background: @SUBTLE@;
+}
+QLineEdit:disabled, QComboBox:disabled, QSpinBox:disabled, QDoubleSpinBox:disabled,
+QDateEdit:disabled, QTimeEdit:disabled, QDateTimeEdit:disabled, QPlainTextEdit:disabled, QTextEdit:disabled {
+    color: @INPUT_DISABLED@; background: @SUBTLE@; border-color: @BORDER@;
+}
+QLineEdit[inputWarning="true"], QComboBox[inputWarning="true"], QSpinBox[inputWarning="true"],
+QDoubleSpinBox[inputWarning="true"], QDateEdit[inputWarning="true"], QTimeEdit[inputWarning="true"],
+QDateTimeEdit[inputWarning="true"], QPlainTextEdit[inputWarning="true"], QTextEdit[inputWarning="true"] {
+    color: @INPUT_WARNING@; background: @WARNING_BG@; border: 1px solid @WARNING@;
+}
+QLineEdit[inputError="true"], QComboBox[inputError="true"], QSpinBox[inputError="true"],
+QDoubleSpinBox[inputError="true"], QDateEdit[inputError="true"], QTimeEdit[inputError="true"],
+QDateTimeEdit[inputError="true"], QPlainTextEdit[inputError="true"], QTextEdit[inputError="true"] {
+    color: @INPUT_ERROR@; background: @ERROR_BG@; border: 2px solid @ERROR@;
+}
+QComboBox QAbstractItemView { color: @TEXT@; font-weight: 400; background: @FLOATING@; border-color: @BORDER@; selection-background-color: @ACCENT_FILL@; selection-color: @SELECTION_TEXT@; }
+
+QListWidget, QTableWidget, QTreeWidget, QAbstractItemView {
+    color: @TEXT@; background: @PANEL@; alternate-background-color: @SUBTLE@; border-color: @BORDER@;
+    selection-background-color: @SELECTION@; selection-color: @SELECTION_TEXT@;
+}
+QListWidget::item:selected, QTableWidget::item:selected, QTreeWidget::item:selected { background: @SELECTION@; color: @SELECTION_TEXT@; }
+QHeaderView::section { color: @TEXT@; background: @FLOATING@; border-color: @BORDER@; }
+
+QCheckBox, QRadioButton { color: @TEXT@; }
+QSlider::groove:horizontal { background: @BORDER@; }
+QSlider::sub-page:horizontal { background: @ACCENT@; }
+QSlider::handle:horizontal { background: @TEXT@; border-color: @ACCENT@; }
+QSplitter::handle { background: @BORDER@; }
+
+QLabel#Notice { color: @SELECTION_TEXT@; background: @SELECTION@; border-color: @SOFT_BLUE_BORDER@; }
+QLabel#Message { color: @INPUT_WARNING@; background: @WARNING_BG@; border-color: @WARNING_BORDER@; }
+QLabel#FieldError { color: @DANGER_TEXT@; }
+QLabel[visualRole="warning"] { color: @INPUT_WARNING@; }
+QFrame#StatusBar, QLabel#Status { background: @PANEL@; border-color: @BORDER@; }
+QWidget#M6MapTools { background: @WINDOW@; }
+
+QMenu, QMenuBar { color: @TEXT@; background: @FLOATING@; border: 1px solid @BORDER@; }
+QMenu::item:selected, QMenuBar::item:selected { color: @SELECTION_TEXT@; background: @ACCENT_FILL@; }
+QToolBar { background: @PANEL@; border-color: @BORDER@; }
+QToolTip { color: @ON_ACCENT@; background: @FLOATING@; border-color: @SCROLL_HANDLE@; }
+QProgressBar { color: @TEXT@; background: @FLOATING@; border: 1px solid @BORDER@; border-radius: 4px; text-align: center; }
+QProgressBar::chunk { background: @PROGRESS@; border-radius: 3px; }
+
+QScrollBar:vertical, QScrollBar:horizontal { background: @SUBTLE@; }
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal { background: @SCROLL_HANDLE@; border-color: @SCROLL_BORDER@; }
+QScrollBar::handle:vertical:hover, QScrollBar::handle:horizontal:hover { background: @SCROLL_HOVER@; border-color: @MUTED@; }
+QScrollBar::handle:vertical:pressed, QScrollBar::handle:horizontal:pressed { background: @ACCENT_FILL@; border-color: @ACCENT@; }

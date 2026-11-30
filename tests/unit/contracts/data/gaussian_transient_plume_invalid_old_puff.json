@@ -1,0 +1,8 @@
+{
+  "snapshot_id": "old-puff-must-fail",
+  "input_schema_version": "gaussian_puff_input_v0.1",
+  "model_version": "gaussian_puff_v0.1",
+  "puff_release_interval_s": 10.0,
+  "sigma_x_method": "horizontal_isotropy_sigma_x_equals_sigma_y",
+  "calculation_mode": "gaussian_puff"
+}

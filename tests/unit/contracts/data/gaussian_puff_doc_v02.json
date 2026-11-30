@@ -1,0 +1,105 @@
+{
+  "snapshot_id": "gp-20260913-001",
+  "input_schema_version": "gaussian_puff_input_v0.1",
+  "model_version": "gaussian_puff_v0.1",
+  "scenario_id": "scenario-001",
+  "scenario_version": 3,
+  "validated_at": "2026-09-13T10:00:00+08:00",
+  "source_data_versions": [
+    {
+      "source_type": "coordinate_system",
+      "record_id": "local-east-north",
+      "version": "coord-v1"
+    },
+    {
+      "source_type": "gas_mixture",
+      "record_id": "mix-light-001",
+      "version": "1.0"
+    }
+  ],
+  "release_start_time_s": 0.0,
+  "release_stop_time_s": 600.0,
+  "calculation_end_time_s": 1200.0,
+  "puff_release_interval_s": 10.0,
+  "output_interval_s": 20.0,
+  "output_times_s": [
+    0.0,
+    20.0,
+    1200.0
+  ],
+  "release_rate_kg_s": 1.0,
+  "source_x_m": 0.0,
+  "source_y_m": 0.0,
+  "source_height_m": 2.0,
+  "source_geometry": "point",
+  "wind_x_m_s": 2.0,
+  "wind_y_m_s": 0.0,
+  "wind_reference_height_m": 10.0,
+  "stability_class": "D",
+  "surface_category": "open_country",
+  "sigma_x_method": "horizontal_isotropy_sigma_x_equals_sigma_y",
+  "ambient_temperature_k": 298.15,
+  "ambient_pressure_pa": 101325.0,
+  "regime_assessment": {
+    "property_model_version": "ideal_gas_same_reference_state_v1.0",
+    "mixture_molar_mass_kg_mol": 0.016641007000000003,
+    "dry_air_molar_mass_kg_mol": 0.02896546,
+    "gas_constant_j_mol_k": 8.31446261815324,
+    "reference_temperature_K": 298.15,
+    "reference_pressure_pa": 101325.0,
+    "source_density_kg_m3": 0.6801852610351419,
+    "air_density_kg_m3": 1.183935501685863,
+    "density_ratio": 0.5745120912977043,
+    "regime_classification": "light_gas",
+    "assessment_warning_codes": [
+      "light_gas_buoyancy_not_modeled"
+    ]
+  },
+  "gas_mixture_id": "mix-light-001",
+  "gas_mixture_version": "1.0",
+  "components": [
+    {
+      "component_id": "CH4",
+      "component_name": "甲烷",
+      "mole_fraction": 0.95,
+      "molar_mass_kg_mol": 0.01604246
+    },
+    {
+      "component_id": "N2",
+      "component_name": "氮气",
+      "mole_fraction": 0.05,
+      "molar_mass_kg_mol": 0.0280134
+    }
+  ],
+  "coordinate_system": {
+    "coordinate_system_id": "local-east-north",
+    "coordinate_system_name": "项目局部坐标系",
+    "origin_description": "井口为原点",
+    "x_axis_direction": "向东",
+    "y_axis_direction": "向北",
+    "length_unit": "m",
+    "epsg_code": null
+  },
+  "domain_x_min_m": -200.0,
+  "domain_x_max_m": 2000.0,
+  "domain_y_min_m": -500.0,
+  "domain_y_max_m": 500.0,
+  "grid_dx_m": 50.0,
+  "grid_dy_m": 50.0,
+  "eval_heights_m": [
+    0.0,
+    1.5
+  ],
+  "fixed_receptors": [
+    {
+      "receptor_id": "R001",
+      "receptor_name": "井场边界受体",
+      "global_x_m": 1000.0,
+      "global_y_m": 50.0,
+      "evaluation_height_m": 1.5
+    }
+  ],
+  "confirmed_warning_codes": [
+    "light_gas_buoyancy_not_modeled"
+  ]
+}

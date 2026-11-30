@@ -1,0 +1,78 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, coverage, and static-analysis caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# IDE and operating-system local files
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+!.env.template
+*.local
+*.local.*
+
+# Logs and temporary/editor files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
+
+# Python/package build outputs and installers
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.whl
+*.exe
+*.msi
+*.msix
+*.appx
+*.zip
+*.7z
+*.rar
+
+# Local user workspaces and databases (never source fixtures)
+*.wsrproject
+*.wsrpkg
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated calculation/test evidence inside the source checkout
+/04_计算与测试结果/
+/risk_layout/
+
+# Generic runtime export directories
+/logs/
+/tmp/
+/temp/
+/exports/
+/run_outputs/
